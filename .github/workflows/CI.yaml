@@ -25,7 +25,7 @@ jobs:
         run: echo "testing successed"
   Test:
     runs-on: ubuntu-latest
-
+    needs: Build
     steps:
       - name: Execute Tests
         run: echo "Testing passed SuccessFully"

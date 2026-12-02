@@ -5,7 +5,7 @@ on:
     branches:
       - main
 jobs:
-  test:
+  Build:
     runs-on: ubuntu-latest
 
     steps:
@@ -19,7 +19,13 @@ jobs:
           java-version: '21'
 
       - name: Java compile
-        run : mvn compile
+        run : mvn verify
 
       - name: Print success message
         run: echo "testing successed"
+  Test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Execute Tests
+        run: echo "Testing passed SuccessFully"

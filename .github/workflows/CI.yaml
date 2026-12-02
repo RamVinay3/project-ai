@@ -6,8 +6,20 @@ on:
       - main
 jobs:
   test:
-    runs-on: macos-latest
+    runs-on: ubuntu-latest
 
     steps:
-      - name: "Print success message"
+      - name: clone project
+        uses: actions/checkout@v4
+
+      - name: Setup Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: Java compile
+        run : mvn compile
+
+      - name: Print success message
         run: echo "testing successed"

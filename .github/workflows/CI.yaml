@@ -35,6 +35,8 @@ jobs:
           PROD_DB_USER_NAME: ${{secrets.PROD_DB_USER_NAME}}
           PROD_DB_PASSWORD: ${{secrets.PROD_DB_PASSWORD}}
           REDIS_SIMILARITY_SEARCH_THRESHHOLD: ${{secrets.REDIS_SIMILARITY_SEARCH_THRESHHOLD}}
+          PROD_REDIS_USERNAME: ${{secrets.PROD_REDIS_USERNAME}}
+          PROD_REDIS_PASSWORD: ${{secrets.PROD_REDIS_PASSWORD}}
 
       - name: Print success message
         run: echo "testing successed"

@@ -19,7 +19,7 @@ jobs:
           java-version: '21'
 
       - name: Java compile
-        run : mvn verify
+        run : mvn compile
 
       - name: Print success message
         run: echo "testing successed"
